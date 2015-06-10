@@ -22,8 +22,9 @@ Artículo de revista que incluye una descripción breve del proyecto que se real
 
 
 **Principales Interesados**:
-* Autores del artículo: Rubén Romero, Francisco P. Romero, Arturo Peralta, José A. Olivas, Jesús Serrano Guerrero.
-* Organizadores del Special Isssue: Jesús Alcalá, Oscar Cordón, José Alonso
+
+
+
 
 **Requisitos y Restricciones Generales**:
 * Tiene que estar en inglés bien escrito y seguir la organización de otros papers similares tal y como nos han indicado.
