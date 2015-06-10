@@ -1,7 +1,7 @@
 **Documentación Docpath**
 
 * [Artículos Las Vegas](https://drive.google.com/open?id=0B6JPrN17fCTtdTV2YXVMNnp0Zms&authuser=0)
-* [Directorio de Documentación Común DOCPATH-SMILE](https://drive.google.com/folderview?id=0B6JPrN17fCTtNEw3cW9lOW13OHM&usp=sharing
+* [Directorio de Documentación Común DOCPATH-SMILE](https://drive.google.com/folderview?id=0B6JPrN17fCTtNEw3cW9lOW13OHM&usp=sharing)
 * [Directorio de Documentación Propio DOCPATH-WORK](https://drive.google.com/folderview?id=0B6JPrN17fCTtUlFUSUVNQVdMM28&usp=sharing)
 * Memorias de documentación entregada
 * Repositorio Bitbucket Docpath SOLR
