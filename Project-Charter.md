@@ -49,5 +49,9 @@ Artículo de revista que incluye una descripción breve del proyecto que se real
 
 
 **Jefe de Proyecto (ESI-CR)**: Francisco Pascual Romero Chicharro
+
 **Equipo de Proyecto**: Rubén Romero Córdoba
+
 **Patrocinador**: José Ángel Olivas Varela
+
+[Documentos de Entrada](Documentos de Entrada)
