@@ -9,11 +9,13 @@ Enunciado del Trabajo	Mails intercambiados con Jesús Alcalá	Respuesta Jesús A
 **Estándares**
 
 [Information for Authors](http://cis.ieee.org/ieee-computational-intelligence-magazine/134-ieee-computational-intelligence-magazine-paper-submission-guidelines-and-information-for-authors.html)
-[Paper Submission Guideline ](http://cis.ieee.org/images/files/Documents/CIM/cim-authors-guidelines.pdf
+
+[Paper Submission Guideline ](http://cis.ieee.org/images/files/Documents/CIM/cim-authors-guidelines.pdf)
 
 **Factores Ambientales de la Organización**
 
 [Organigrama del Equipo SMILE](http://smile.esi.uclm.es/smile/integrantes/)
+
 [Descripción del GRUPO](http://smile.esi.uclm.es/smile/)
 
 **Activos de los procesos de la organización** 
