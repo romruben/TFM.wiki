@@ -9,9 +9,10 @@ Dado que existen dos necesidades principales dentro del grupo de investigación 
 * Publicación en una revista bien posicionada en JCR
 
 
-**Criterios: de Éxito**: 
-*Aceptación del Artículo en el IEEECIM
-*Calificación de Sobresaliente (mínimo) del TFM de Rubén
+**Criterios de Éxito**: 
+
+* Aceptación del Artículo en el IEEECIM
+* Calificación de Sobresaliente (mínimo) del TFM de Rubén
 
 
 
