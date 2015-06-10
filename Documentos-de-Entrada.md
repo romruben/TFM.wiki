@@ -17,5 +17,6 @@ Enunciado del Trabajo	Mails intercambiados con Jesús Alcalá	Respuesta Jesús A
 [Descripción del GRUPO](http://smile.esi.uclm.es/smile/)
 
 **Activos de los procesos de la organización** 
-* Plantillas de Proyectos Pablo Lledó
-* Plantilla de Proyectos Trello	
+
+* [Plantillas de Proyectos Pablo Lledó](http://pablolledo.com/plantillas/)
+
