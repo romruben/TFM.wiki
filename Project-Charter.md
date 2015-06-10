@@ -29,6 +29,7 @@ Artículo de revista que incluye una descripción breve del proyecto que se real
 * Restricción en cuanto a espacio y tiempo. No existe restricción de espacio para el Trabajo Fin de Master. 
 
 **Principales Hitos**
+
 1. **5 de Junio**: Comienzo del trabajo
 2. **15 de Agosto**: Presentación del Artículo)
 3. **15 de Septiembre**: Entrega del Documento del TFM (tentativo)
@@ -40,6 +41,11 @@ Artículo de revista que incluye una descripción breve del proyecto que se real
 
 
 **Riesgos Principales**
+
+* La documentación no tiene la calidad suficiente y no hay tiempo suficiente para cambiarla (Probabilidad Alta)
+* No cumplir con las restricciones de tiempo porque no es posible dedicar tiempo al trabajo (Probabilidad Media)
+* No se consiguen los resultados mínimos en las prueba (Probabilidad Baja)
+
 
 **Jefe de Proyecto (ESI-CR)**: Francisco Pascual Romero Chicharro
 **Equipo de Proyecto**: Rubén Romero Córdoba
