@@ -23,7 +23,14 @@ Artículo de revista que incluye una descripción breve del proyecto que se real
 
 **Principales Interesados**:
 
+* Autores del artículo: 
+ - Rubén Romero (equipo de trabajo)
+ - Francisco P. Romero (director del proyecto) 
+ - Arturo Peralta 
+ - José A. Olivas (revisión intermedia)
+ - Jesús Serrano Guerrero (revisión final).
 
+* Organizadores del Special Isssue: Jesús Alcalá, Oscar Cordón, José Alonso (mantener informados/IFSA)
 
 
 **Requisitos y Restricciones Generales**:
