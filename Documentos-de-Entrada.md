@@ -8,8 +8,6 @@ Enunciado del Trabajo	Mails intercambiados con Jesús Alcalá	Respuesta Jesús A
 
 **Estándares**
 
-Papers relacionados 	
-
 [Information for Authors](http://cis.ieee.org/ieee-computational-intelligence-magazine/134-ieee-computational-intelligence-magazine-paper-submission-guidelines-and-information-for-authors.html)
 [Paper Submission Guideline ](http://cis.ieee.org/images/files/Documents/CIM/cim-authors-guidelines.pdf
 
