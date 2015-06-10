@@ -10,9 +10,8 @@ Dado que existen dos necesidades principales dentro del grupo de investigación 
 
 
 **Criterios: de Éxito**: 
-1. Aceptación del Artículo en el IEEECIM
-
-2. Calificación de Sobresaliente (mínimo) del TFM de Rubén
+*Aceptación del Artículo en el IEEECIM
+*Calificación de Sobresaliente (mínimo) del TFM de Rubén
 
 
 
