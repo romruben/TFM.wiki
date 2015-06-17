@@ -1,17 +1,34 @@
-**Entregables**
+*Enunciado básico del trabajo*: El trabajo debe permitir redactar un artículo completo que incluya una descripción breve del proyecto realizado con la empresa, una amplia descripción del software utilizado y algún ejemplo de la aplicabilidad real en las áreas de trabajo. 
 
-1. *Artículo IEEE-CM*:
+Para la descripción del software utilizado nos vamos a centrar de forma individual en aquellos puntos en los que el proyecto requería procesamiento lingüístico. Para cada uno de esos puntos se estudiarán que frameworks se disponen y que rendimiento ofrecen tanto en calidad de los resultados como en eficiencia. 
 
+Los puntos sujetos de estudio serán los siguientes: 
+* Tokenización y POSTagging [^1]
+[^1] Los resultados serán parecido para todos los frameworks salvo en cuanto a rendimiento
+* Top Terms Extraction/Weigthing Schemes
+[^2] Puede ser muy interesante
+* Language Detection
+* Collocations/Name Entity Recognition
+[^4] De esto hicimos poco así que puede ser lo más descartable
+* Content Search (synonyms, etc.)  [^5]
+[^5] Comparar búsquedas y sinónimos en elastic search y solr por ejemplo.
+* Document Clustering/Classification [^6]
+[^6] Para el final, también es algo que se hizo solo con TEHANU
 
-Características del procesamiento linguístico que es necesario para el proyecto Docpath y dentro de cada característica analizar qué frameworks nos los proporcionan y sus resultados.
+No será necesario hacer todo,  con los cuatro más significativos sería suficiente.
 
-Punto de por	
-- Tokenización y POSTtagging
-- Weighting terms: Importante
+**Artículo IEEE-CM**
 
+Partes del artículo 
+1. Introducción [^7]
+[^7] Falta introducir esquema, se hará al final 
+2. Descripción del Proyecto con DOCPATH [^8]
+[^8] Mirar [artículo de las vegas](https://drive.google.com/open?id=0B6JPrN17fCTtdTV2YXVMNnp0Zms&authuser=0)
+3.  Descripción del software utilizado
+4. Conclusiones y Trabajo Futuro [^9]
+[^9] Falta introducir esquema, se hrá al final 
 
-
-2.  *Trabajo Fin de Master*:
+**Trabajo Fin de Master**
 
 Según la normativa del Master MUTIA el trabajo fin de master deberá contener al menos los siguientes apartados, claramente identificados:
 
