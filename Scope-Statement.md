@@ -1,32 +1,36 @@
-*Enunciado básico del trabajo*: El trabajo debe permitir redactar un artículo completo que incluya una descripción breve del proyecto realizado con la empresa, una amplia descripción del software utilizado y algún ejemplo de la aplicabilidad real en las áreas de trabajo. 
+**Enunciado básico del trabajo**
+
+El trabajo debe permitir redactar un artículo completo que incluya una descripción breve del proyecto realizado con la empresa, una amplia descripción del software utilizado y algún ejemplo de la aplicabilidad real en las áreas de trabajo. 
 
 Para la descripción del software utilizado nos vamos a centrar de forma individual en aquellos puntos en los que el proyecto requería procesamiento lingüístico. Para cada uno de esos puntos se estudiarán que frameworks se disponen y que rendimiento ofrecen tanto en calidad de los resultados como en eficiencia. 
 
 Los puntos sujetos de estudio serán los siguientes: 
 * Tokenización y POSTagging [^1]
-[^1] Los resultados serán parecido para todos los frameworks salvo en cuanto a rendimiento
+[^1]: Los resultados serán parecido para todos los frameworks salvo en cuanto a rendimiento
 * Top Terms Extraction/Weigthing Schemes
-[^2] Puede ser muy interesante
+[^2]: Puede ser muy interesante
 * Language Detection
-* Collocations/Name Entity Recognition
-[^4] De esto hicimos poco así que puede ser lo más descartable
+* Collocations/Name Entity Recognition[^4]
+[^4]: De esto hicimos poco así que puede ser lo más descartable
 * Content Search (synonyms, etc.)  [^5]
-[^5] Comparar búsquedas y sinónimos en elastic search y solr por ejemplo.
+[^5]: Comparar búsquedas y sinónimos en elastic search y solr por ejemplo.
 * Document Clustering/Classification [^6]
-[^6] Para el final, también es algo que se hizo solo con TEHANU
+[^6]: Para el final, también es algo que se hizo solo con TEHANU
 
 No será necesario hacer todo,  con los cuatro más significativos sería suficiente.
 
 **Artículo IEEE-CM**
 
 Partes del artículo 
-1. Introducción [^7]
-[^7] Falta introducir esquema, se hará al final 
-2. Descripción del Proyecto con DOCPATH [^8]
-[^8] Mirar [artículo de las vegas](https://drive.google.com/open?id=0B6JPrN17fCTtdTV2YXVMNnp0Zms&authuser=0)
+
+1. Introducción (pendiente esquema)
+ 
+2. Descripción del Proyecto con DOCPATH [mirar](https://drive.google.com/open?id=0B6JPrN17fCTtdTV2YXVMNnp0Zms&authuser=0)
+
 3.  Descripción del software utilizado
-4. Conclusiones y Trabajo Futuro [^9]
-[^9] Falta introducir esquema, se hrá al final 
+
+4. Conclusiones y Trabajo Futuro (pendiente esquema)
+
 
 **Trabajo Fin de Master**
 
@@ -37,10 +41,13 @@ Según la normativa del Master MUTIA el trabajo fin de master deberá contener a
 
 Por lo tanto el entregable se subdivide en los siguientes subentregables.
 
-2.1 *Artículo*: 
-2.2 *Currículum vitae del autor*:
-2.3 *Informe sobre las asignaturas cursadas*:
-2.4 *Presentación para el TFM*
+2.1. *Artículo*
+
+2.2. *Currículum vitae del autor*:
+
+2.3. *Informe sobre las asignaturas cursadas*:
+
+2.4. *Presentación para el TFM*
 
 *Documentación relacionada*: 
 * [Normativa UCLM](http://www.uclm.es/doc/?id=UCLMDOCID-12-27)
