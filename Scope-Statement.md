@@ -5,17 +5,18 @@ El trabajo debe permitir redactar un artículo completo que incluya una descripc
 Para la descripción del software utilizado nos vamos a centrar de forma individual en aquellos puntos en los que el proyecto requería procesamiento lingüístico. Para cada uno de esos puntos se estudiarán que frameworks se disponen y que rendimiento ofrecen tanto en calidad de los resultados como en eficiencia. 
 
 Los puntos sujetos de estudio serán los siguientes: 
-* Tokenización y POSTagging [^1]
-[^1]: Los resultados serán parecido para todos los frameworks salvo en cuanto a rendimiento
-* Top Terms Extraction/Weigthing Schemes
-[^2]: Puede ser muy interesante
-* Language Detection
-* Collocations/Name Entity Recognition[^4]
-[^4]: De esto hicimos poco así que puede ser lo más descartable
-* Content Search (synonyms, etc.)  [^5]
-[^5]: Comparar búsquedas y sinónimos en elastic search y solr por ejemplo.
-* Document Clustering/Classification [^6]
-[^6]: Para el final, también es algo que se hizo solo con TEHANU
+
+* *Tokenización y POSTagging*: Los resultados serán parecidos para todos los frameworks salvo en cuanto a rendimiento
+
+* *Top Terms Extraction/Weigthing Schemes*: Puede ser muy interesante, sobre todo por que si no hay muchos esquemas implementados se puede defender el haber utilizado el nuestro.
+
+* *Language Detection*
+
+* *Collocations/Name Entity Recognition*: De esto hicimos poco así que puede ser lo más descartable
+
+* *Content Search (synonyms, etc.)*:  Comparar búsquedas y sinónimos en elastic search y solr por ejemplo.
+
+* *Document Clustering/Classification*: Para el final, también es algo que se hizo solo con TEHANU
 
 No será necesario hacer todo,  con los cuatro más significativos sería suficiente.
 
