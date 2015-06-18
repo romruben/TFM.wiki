@@ -39,4 +39,8 @@ Se obtendrá una matriz de comunicaciones por actividad y con los distintos inte
 
 Se obtendrá un registro de riesgos según el Modelo Lledó
 
+## Cierre del Proyecto
+
+Cuando se termine el proyecto TFM se sacará un fork estable y se guardará en la organización de Smile de github con el fin de disponer de los proyectos estables y mantener los repositorios individuales para pruebas.
+
 **No procede planificar: RECURSOS HUMANOS, COSTE, ADQUISICIONES, INTERESADOS.**
