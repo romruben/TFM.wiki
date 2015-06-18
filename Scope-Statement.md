@@ -1,4 +1,4 @@
-# ENUNCIADO BÁSICO DEL TRABAJO
+## ENUNCIADO BÁSICO DEL TRABAJO
 
 El trabajo debe permitir redactar un artículo completo que incluya una descripción breve del proyecto realizado con la empresa, una amplia descripción del software utilizado y algún ejemplo de la aplicabilidad real en las áreas de trabajo. 
 
@@ -20,11 +20,19 @@ Los puntos sujetos de estudio serán los siguientes:
 
 No será necesario hacer todo,  con los cuatro más significativos sería suficiente.
 
-Para 
+Para cada uno de los puntos anteriores se desarrollará un trabajo dividido en las siguientes tareas
 
-# ENTREGABLES
+* **Frameworks**: Para cada una de las tareas se seleccionarán aquellos frameworks que a priori puedan arrojar mejores resultados. Se describirán brevemente y se explicará la causa de su elección
 
-## Artículo IEEE-CM
+* **Experiment Design**: Se diseñara el experimento para evaluar los frameworks anteriores dentro del marco de la tarea elegida. Para lo cual se deberá responder, entre otras, a las siguientes preguntas: ¿qué se debe conseguir con la tarea? ¿con qué documentos se va a realizar la tarea?  ¿qué métricas de calidad/rendimiento se utilizarán para evaluar los frameworks?
+
+* **Implementation**: Se implementarán las pruebas especificadas anteriormente.
+
+* **Execution & Analysis**: Se ejecutarán las pruebas, se obtendrán las mediciones según lo establecido y se interpretarán los resultados con el fin de tomar una decisión sobre el mejor de los frameworks.
+
+## ENTREGABLES
+
+### Artículo IEEE-CM
 
 Partes del artículo 
 
@@ -37,7 +45,7 @@ Partes del artículo
 4. Conclusiones y Trabajo Futuro (pendiente esquema)
 
 
-## Trabajo Fin de Master
+### Trabajo Fin de Master
 
 Según la normativa del Master MUTIA el trabajo fin de master deberá contener al menos los siguientes apartados, claramente identificados:
 
@@ -60,4 +68,4 @@ Por lo tanto el entregable se subdivide en los siguientes subentregables.
 
 ## ESTRUCTURA DE DESGLOSE DE TRABAJOS
 
-![Estructura de Desglose del Trabajo](https://drive.google.com/file/d/0B6JPrN17fCTtX0JMaHZIM3dkU1U/view?usp=sharing)
+[Estructura de Desglose del Trabajo](https://drive.google.com/file/d/0B6JPrN17fCTtX0JMaHZIM3dkU1U/view?usp=sharing)
