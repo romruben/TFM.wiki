@@ -1,4 +1,4 @@
-**Enunciado básico del trabajo**
+# ENUNCIADO BÁSICO DEL TRABAJO
 
 El trabajo debe permitir redactar un artículo completo que incluya una descripción breve del proyecto realizado con la empresa, una amplia descripción del software utilizado y algún ejemplo de la aplicabilidad real en las áreas de trabajo. 
 
@@ -20,7 +20,11 @@ Los puntos sujetos de estudio serán los siguientes:
 
 No será necesario hacer todo,  con los cuatro más significativos sería suficiente.
 
-**Artículo IEEE-CM**
+Para 
+
+# ENTREGABLES
+
+## Artículo IEEE-CM
 
 Partes del artículo 
 
@@ -33,7 +37,7 @@ Partes del artículo
 4. Conclusiones y Trabajo Futuro (pendiente esquema)
 
 
-**Trabajo Fin de Master**
+## Trabajo Fin de Master
 
 Según la normativa del Master MUTIA el trabajo fin de master deberá contener al menos los siguientes apartados, claramente identificados:
 
@@ -54,3 +58,6 @@ Por lo tanto el entregable se subdivide en los siguientes subentregables.
 * [Normativa UCLM](http://www.uclm.es/doc/?id=UCLMDOCID-12-27)
 * [Trabajo Fin de Master - Adel El Biari] (https://drive.google.com/open?id=0B6JPrN17fCTtcGxsWVEtTDhuVDg&authuser=0)
 
+## ESTRUCTURA DE DESGLOSE DE TRABAJOS
+
+![Estructura de Desglose del Trabajo](https://drive.google.com/file/d/0B6JPrN17fCTtX0JMaHZIM3dkU1U/view?usp=sharing)
