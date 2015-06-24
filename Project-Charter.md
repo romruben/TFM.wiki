@@ -41,7 +41,7 @@ Artículo de revista que incluye una descripción breve del proyecto que se real
 **Principales Hitos**
 
 1. **5 de Junio**: Comienzo del trabajo
-2. **15 de Agosto**: Presentación del Artículo)
+2. **15 de Agosto**: Presentación del Artículo
 3. **15 de Septiembre**: Entrega del Documento del TFM (tentativo)
 4. **30 de Septiembre**: Defensa del TFM
 5. **5 de Octubre**: Notificación de los resultados de las revisiones
