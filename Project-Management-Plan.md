@@ -26,9 +26,17 @@ Se creará un documento en Google Drive, siguiendo la plantilla de Lledó,  en e
 
 ## Calidad
 
+### Estandares:
+  
+* [Information for Authors](http://cis.ieee.org/ieee-computational-intelligence-magazine/134-ieee-computational-intelligence-magazine-paper-submission-guidelines-and-information-for-authors.html)
+* [Paper Submission Guideline ](http://cis.ieee.org/images/files/Documents/CIM/cim-authors-guidelines.pdf)
+* [Research Paper Checklist](http://www.uwosh.edu/wcenter/links-resources/ResearchPaperChecklistsBaglione.pdf)
+* [Checklist for Writing - Scientific Papers](http://www.acep.org/workarea/DownloadAsset.aspx?id=5792)
+
 * Definición de las Métricas de calidad de los entregables
-* Lista de control de la calidad de los entregables: Hoja de chequeo para comprobaciones rutinarias sobre los documentos generados
+
 * Flowchart(xmind) para verificar la calidad de los entregables.
+
 * Lista de control de la calidad del proceso, es decir, de la organización del proyecto.
 
 ## Comunicaciones
